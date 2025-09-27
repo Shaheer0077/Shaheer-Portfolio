@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - Shaheer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="fade-in">
+      <div class="brand">
+        <div class="logo">SR</div>
+        <div>
+          <div style="font-weight:800">Shaheer</div>
+          <div class="subtitle">Web Developer • Portfolio</div>
+        </div>
+      </div>
+
+      <nav class="nav-desktop">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link" href="#skills">Skills</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1 class="fade-in">Hello — I’m <span id="name">Shaheer</span>.</h1>
+        <p class="lead fade-in" id="bio">
+          I’m a passionate web developer focused on creating responsive, modern, and user-friendly websites.
+        </p>
+
+        <div class="card reveal">
+          <div class="card-title">Featured Project</div>
+          <div style="margin-top:10px">
+            <div class="project-title">Smart Fitness Agent</div>
+            <div class="project-desc">
+              An AI-driven fitness web application that provides real-time workout feedback, posture correction, and personalized workout plans.
+            </div>
+            <div class="project-links">
+              <a class="btn" href="http://Smart-blush-two.vercel.app" target="_blank">View project</a>
+              <a class="btn" href="Shaheer CV.pdf" target="_blank">Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card avatar reveal">
+          <img src="./image1.jpg" alt="Shaheer Profile" class="profile-img">
+        </div>
+        <div class="card reveal" style="margin-top:12px">
+          <div class="card-title">Contact</div>
+          <div class="contact-email">Email: <a href="mailto:shaheerrajpoot07@gmail.com">shaheerrajpoot07@gmail.com</a></div>
+          <div class="skills" id="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Tailwind CSS</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">Flask</span>
+            <span class="skill">Git/GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="fade-in">Projects</h2>
+      <div class="projects-grid">
+        <div class="project card reveal">
+          <div class="project-title">Smart Fitness Agent</div>
+          <div class="project-desc">AI-based fitness web application with computer vision for posture correction and personalized workout plans.</div>
+          <div class="project-links"><a class="btn" href="http://Smart-blush-two.vercel.app" target="_blank">Live</a></div>
+        </div>
+        <div class="project card reveal">
+          <div class="project-title">E-commerce Website</div>
+          <div class="project-desc">A React.js and Tailwind CSS-based e-commerce platform with responsive design and modern UI.</div>
+          <div class="project-links"><a class="btn" href="https://react-ecommerce-website-bedm.vercel.app/" target="_blank">Live</a></div>
+        </div>
+        <div class="project card reveal">
+          <div class="project-title">Expense Tracker App</div>
+          <div class="project-desc">A simple expense tracker built to manage personal finances with an easy-to-use interface.</div>
+          <div class="project-links"><a class="btn" href="https://expense-tracker-theta-swart-76.vercel.app/" target="_blank">Live</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card reveal">
+        <h3>Get in touch</h3>
+        <p class="lead">Want to work together or need help with a project? Email me — <a href="mailto:shaheerrajpoot07@gmail.com">shaheerrajpoot07@gmail.com</a></p>
+        <form id="contactForm">
+          <input type="text" id="inputName" placeholder="Your name">
+          <input type="email" id="inputEmail" placeholder="Your email">
+          <textarea id="inputMessage" placeholder="Message"></textarea>
+          <button class="btn">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer fade-in">
+      Made with ❤️ — Shaheer · <span id="year"></span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
